@@ -1,2 +1,1 @@
-# Maquedano-Site
-Um site sobre mim, Maquendano
+George Walton Lucas Jr. nasceu em 14 de maio de 1944, em Modesto, Califórnia. Ele é um roteirista, diretor e produtor norte-americano, mundialmente famoso por criar as aclamadas franquias Star Wars e Indiana Jones, além de revolucionar os efeitos visuais e o modelo de negócios de Hollywood
